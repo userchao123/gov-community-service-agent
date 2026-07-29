@@ -1,0 +1,36 @@
+# Secrets
+agent/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Data
+milvus_data/
+neo4j-data/
+data/
+
+# Logs
+logs/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+
+# Docker
+apoc.jar
+neo4j.zip
+neo4j-community.zip
+milvus_data.db/
+moved to .gitignore
+cloud_agent-output.txt
+test/auto_eval/last_report.txt

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "gov_service": {
+      "command": "python",
+      "args": ["-m", "mcp_servers.gov_service_server"],
+      "cwd": "agent",
+      "transport": "stdio"
+    }
+  }
+}

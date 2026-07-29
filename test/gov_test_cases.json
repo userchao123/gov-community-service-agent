@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "question": "苏州公积金怎么提取出来？需要什么条件？",
+    "expected_agent": "policy_agent",
+    "expected_tools": ["search_policy_docs"],
+    "keywords": ["公积金", "提取", "条件"],
+    "difficulty": "easy",
+    "is_multi_turn": false,
+    "category": "政策咨询"
+  },
+  {
+    "id": 2,
+    "question": "我想把户口迁到苏州来，大学生落户要什么条件？",
+    "expected_agent": "policy_agent",
+    "expected_tools": ["search_policy_docs"],
+    "keywords": ["落户", "大学生", "条件"],
+    "difficulty": "easy",
+    "is_multi_turn": false,
+    "category": "政策咨询"
+  },
+  {
+    "id": 3,
+    "question": "我的社保卡前两天丢了，怎么补办？要带什么东西？",
+    "expected_agent": "policy_agent",
+    "expected_tools": ["search_policy_docs"],
+    "keywords": ["社保卡", "补办"],
+    "difficulty": "easy",
+    "is_multi_turn": false,
+    "category": "政策咨询"
+  },
+  {
+    "id": 4,
+    "question": "我是外地户口，在苏州交了好几年社保，现在孩子要上小学了能在苏州读吗？需要什么政策条件？",
+    "expected_agent": "policy_agent",
+    "expected_tools": ["search_policy_docs", "check_policy_conditions"],
+    "keywords": ["外地", "子女入学", "社保"],
+    "difficulty": "medium",
+    "is_multi_turn": false,
+    "category": "政策咨询"
+  },
+  {
+    "id": 5,
+    "question": "居民医保住院报销比例是多少啊？",
+    "expected_agent": "policy_agent",
+    "expected_tools": ["search_policy_docs"],
+    "keywords": ["医保", "报销", "比例"],
+    "difficulty": "easy",
+    "is_multi_turn": false,
+    "category": "政策咨询"
+  },
+  {
+    "id": 6,
+    "question": "我今年60岁了该退休了，但社保只交了12年还差3年，这种情况怎么办？能一次性补缴吗？",
+    "expected_agent": "policy_agent",
+    "expected_tools": ["search_policy_docs", "check_policy_conditions"],
+    "keywords": ["退休", "社保", "补缴"],
+    "difficulty": "medium",
+    "is_multi_turn": false,
+    "category": "政策咨询"
+  },
+  {
+    "id": 7,
+    "question": "我单位给我交了职工医保，家里人又帮我交了居民医保，这两个能同时用吗？看病住院的话用哪个报销更划算？能退一个吗？",
+    "expected_agent": "policy_agent",
+    "expected_tools": ["search_policy_docs", "check_policy_conditions", "get_policy_detail"],
+    "keywords": ["职工医保", "居民医保", "重复参保", "报销"],
+    "difficulty": "hard",
+    "is_multi_turn": false,
+    "category": "政策咨询"
+  },
+  {
+    "id": 8,
+    "question": "今年大学毕业想在苏州开个小公司创业，政府有什么补贴或者优惠政策吗？",
+    "expected_agent": "policy_agent",
+    "expected_tools": ["search_policy_docs", "get_policy_detail"],
+    "keywords": ["大学生", "创业", "补贴"],
+    "difficulty": "medium",
+    "is_multi_turn": false,
+    "category": "政策咨询"
+  },
+  {
+    "id": 9,
+    "question": "我们这是90年代的老小区没有电梯，家里老人80多岁了住在6楼下不来，听说现在有老旧小区加装电梯的政策？具体怎么申请，要花多少钱，政府补贴多少？",
+    "expected_agent": "policy_agent",
+    "expected_tools": ["search_policy_docs", "get_policy_detail", "check_policy_conditions"],
+    "keywords": ["老旧小区", "加装电梯", "补贴", "申请"],
+    "difficulty": "hard",
+    "is_multi_turn": false,
+    "category": "政策咨询"
+  },
+  {
+    "id": 10,
+    "question": "听说苏州有公租房可以申请，我每个月工资四千块，能申请吗？具体条件是什么？在哪里申请？",
+    "expected_agent": "policy_agent",
+    "expected_tools": ["search_policy_docs", "check_policy_conditions"],
+    "keywords": ["公租房", "申请条件", "收入"],
+    "difficulty": "medium",
+    "is_multi_turn": false,
+    "category": "政策咨询"
+  },
+  {
+    "id": 11,
+    "question": "帮我查一下我的营业执照办到哪一步了？",
+    "expected_agent": "record_agent",
+    "expected_tools": ["query_user_records"],
+    "keywords": ["营业执照", "进度", "查询"],
+    "difficulty": "easy",
+    "is_multi_turn": false,
+    "category": "办件查询"
+  },
+  {
+    "id": 12,
+    "question": "上周五我申请了公积金提取，业务编号我忘了，能帮我看看现在到哪个环节了吗？",
+    "expected_agent": "record_agent",
+    "expected_tools": ["query_user_records", "get_record_detail"],
+    "keywords": ["公积金提取", "进度", "环节"],
+    "difficulty": "medium",
+    "is_multi_turn": false,
+    "category": "办件查询"
+  },
+  {
+    "id": 13,
+    "question": "我上个月跑了好几趟政务中心办了一堆事，现在记不太清楚都办了些啥，能帮我查查我名下最近都有哪些办件记录吗？",
+    "expected_agent": "record_agent",
+    "expected_tools": ["query_user_records", "search_appointments"],
+    "keywords": ["办件记录", "查询"],
+    "difficulty": "hard",
+    "is_multi_turn": false,
+    "category": "办件查询"
+  },
+  {
+    "id": 14,
+    "question": "查一下我最近的预约记录。",
+    "expected_agent": "record_agent",
+    "expected_tools": ["search_appointments"],
+    "keywords": ["预约记录"],
+    "difficulty": "easy",
+    "is_multi_turn": false,
+    "category": "办件查询"
+  },
+  {
+    "id": 15,
+    "question": "我的不动产登记办到哪一步了？受理编号是WH20260715001，帮我查查。",
+    "expected_agent": "record_agent",
+    "expected_tools": ["query_user_records", "get_record_detail"],
+    "keywords": ["不动产登记", "受理编号", "WH20260715001"],
+    "difficulty": "medium",
+    "is_multi_turn": false,
+    "category": "办件查询"
+  },
+  {
+    "id": 16,
+    "question": "帮我看看我名下有没有正在办着的业务，我身份证号是4201开头的，名字叫张建国。",
+    "expected_agent": "record_agent",
+    "expected_tools": ["query_user_records"],
+    "keywords": ["名下", "正在办理", "身份证"],
+    "difficulty": "hard",
+    "is_multi_turn": false,
+    "category": "办件查询"
+  },
+  {
+    "id": 17,
+    "question": "我想预约明天上午去政务中心办护照，帮我约一个号。",
+    "expected_agent": "appointment_agent",
+    "expected_tools": ["create_appointment"],
+    "keywords": ["预约", "护照", "明天"],
+    "difficulty": "easy",
+    "is_multi_turn": false,
+    "category": "预约服务"
+  },
+  {
+    "id": 18,
+    "question": "我在光谷住，帮我找一下离光谷最近的能办不动产登记的地方，然后帮我预约一个这周五的号。",
+    "expected_agent": "appointment_agent",
+    "expected_tools": ["search_service_points", "create_appointment", "get_available_slots"],
+    "keywords": ["光谷", "不动产登记", "预约"],
+    "difficulty": "medium",
+    "is_multi_turn": false,
+    "category": "预约服务"
+  },
+  {
+    "id": 19,
+    "question": "我下周出差只有周二和周四在苏州，这两天有没有能约上户口迁移的号？最好帮我约上午十点左右的。",
+    "expected_agent": "appointment_agent",
+    "expected_tools": ["search_service_points", "get_available_slots", "create_appointment"],
+    "keywords": ["周二", "周四", "户口迁移", "上午"],
+    "difficulty": "hard",
+    "is_multi_turn": false,
+    "category": "预约服务"
+  },
+  {
+    "id": 20,
+    "question": "怎么预约打个人征信报告？在哪个窗口办？",
+    "expected_agent": "appointment_agent",
+    "expected_tools": ["search_service_points"],
+    "keywords": ["征信报告", "预约"],
+    "difficulty": "easy",
+    "is_multi_turn": false,
+    "category": "预约服务"
+  },
+  {
+    "id": 21,
+    "question": "我前天约了明天下午的公积金业务，现在想取消掉重新约到后天上午，能帮我操作一下吗？",
+    "expected_agent": "appointment_agent",
+    "expected_tools": ["cancel_appointment", "get_available_slots", "create_appointment"],
+    "keywords": ["取消", "重新预约", "公积金"],
+    "difficulty": "medium",
+    "is_multi_turn": false,
+    "category": "预约服务"
+  },
+  {
+    "id": 22,
+    "question": "我想预约办理公司注销，但我不太清楚需要准备什么材料，能帮我先看看需要啥然后再帮我预约吗？",
+    "expected_agent": "appointment_agent",
+    "expected_tools": ["search_service_points", "create_appointment"],
+    "keywords": ["公司注销", "材料", "预约"],
+    "difficulty": "hard",
+    "is_multi_turn": false,
+    "category": "预约服务"
+  },
+  {
+    "id": 23,
+    "question": "办身份证要带哪些东西？",
+    "expected_agent": "guide_agent",
+    "expected_tools": ["get_material_list"],
+    "keywords": ["身份证", "材料"],
+    "difficulty": "easy",
+    "is_multi_turn": false,
+    "category": "办事指引"
+  },
+  {
+    "id": 24,
+    "question": "我准备开一家小餐饮店，从办营业执照到食品经营许可证再到开业，整个流程走下来要经过哪些部门？大概要多长时间？",
+    "expected_agent": "guide_agent",
+    "expected_tools": ["get_process_guide", "get_material_list"],
+    "keywords": ["餐饮店", "营业执照", "食品经营许可证", "流程"],
+    "difficulty": "medium",
+    "is_multi_turn": false,
+    "category": "办事指引"
+  },
+  {
+    "id": 25,
+    "question": "家里老人过世了，名下有套房子和银行存款，我需要办理遗产继承。房产过户和银行取款分别需要什么手续？先去哪个部门？需要所有子女都到场吗？",
+    "expected_agent": "guide_agent",
+    "expected_tools": ["get_process_guide", "get_material_list", "get_location_info"],
+    "keywords": ["遗产继承", "房产过户", "银行", "子女"],
+    "difficulty": "hard",
+    "is_multi_turn": false,
+    "category": "办事指引"
+  },
+  {
+    "id": 26,
+    "question": "出入境大厅在哪里？周六上班吗？",
+    "expected_agent": "guide_agent",
+    "expected_tools": ["get_location_info", "get_service_hours"],
+    "keywords": ["出入境", "地址", "周六"],
+    "difficulty": "easy",
+    "is_multi_turn": false,
+    "category": "办事指引"
+  },
+  {
+    "id": 27,
+    "question": "刚生了个宝宝，给新生儿上户口要带什么材料？去哪里办？流程要走多久？",
+    "expected_agent": "guide_agent",
+    "expected_tools": ["get_material_list", "get_process_guide", "get_location_info"],
+    "keywords": ["新生儿", "上户口", "材料"],
+    "difficulty": "medium",
+    "is_multi_turn": false,
+    "category": "办事指引"
+  },
+  {
+    "id": 28,
+    "question": "我因为工作调动要从苏州去上海，想把苏州的社保关系转移过去，另外公积金也想提出来。这两个业务能同时办吗？应该先办哪个？都需要准备什么材料？",
+    "expected_agent": "guide_agent",
+    "expected_tools": ["get_process_guide", "get_material_list", "get_location_info"],
+    "keywords": ["社保转移", "公积金提取", "上海"],
+    "difficulty": "hard",
+    "is_multi_turn": false,
+    "category": "办事指引"
+  },
+  {
+    "id": 29,
+    "question": "我要投诉政务大厅二楼3号窗口那个工作人员，态度太差了，问她问题爱答不理的。",
+    "expected_agent": "complaint_agent",
+    "expected_tools": ["create_complaint"],
+    "keywords": ["投诉", "窗口", "态度"],
+    "difficulty": "easy",
+    "is_multi_turn": false,
+    "category": "投诉建议"
+  },
+  {
+    "id": 30,
+    "question": "我一个多月前在网上提交的社保转移申请到现在都没动静，打咨询电话打了七八次每次都说在处理，我马上要去新单位报到了，这效率太让人着急了！",
+    "expected_agent": "complaint_agent",
+    "expected_tools": ["create_complaint", "get_complaint_categories"],
+    "keywords": ["社保转移", "超期", "效率"],
+    "difficulty": "medium",
+    "is_multi_turn": false,
+    "category": "投诉建议"
+  },
+  {
+    "id": 31,
+    "question": "我是经常去东湖高新政务中心办事的市民，想提两个建议：第一，停车场收费偏高而且车位太少，每次去都要在路边等很久；第二，建议大厅增加一些自助打印复印设备，有时候材料没带够还得跑到外面去找打印店，很不方便。",
+    "expected_agent": "complaint_agent",
+    "expected_tools": ["submit_suggestion", "create_complaint"],
+    "keywords": ["停车场", "自助设备", "建议", "东湖高新"],
+    "difficulty": "hard",
+    "is_multi_turn": false,
+    "category": "投诉建议"
+  },
+  {
+    "id": 32,
+    "question": "你们那个网上预约系统老是崩，点进去就白屏，能不能好好修一下？",
+    "expected_agent": "complaint_agent",
+    "expected_tools": ["create_complaint"],
+    "keywords": ["预约系统", "崩溃"],
+    "difficulty": "easy",
+    "is_multi_turn": false,
+    "category": "投诉建议"
+  },
+  {
+    "id": 33,
+    "question": "我两个月前办的房产过户到现在都没收到任何通知，中间我打了四五次电话问进度，每次回复都是'还在处理中请您耐心等待'，但我朋友跟我同一天办的都拿到证了。你们总得给我一个说法吧，到底问题出在哪里？",
+    "expected_agent": "complaint_agent",
+    "expected_tools": ["create_complaint", "get_complaint_categories"],
+    "keywords": ["房产过户", "无反馈", "说法"],
+    "difficulty": "medium",
+    "is_multi_turn": false,
+    "category": "投诉建议"
+  },
+  {
+    "id": 34,
+    "question": "我实名投诉光谷政务服务中心不动产登记窗口。你们公示栏写的办理时限是5个工作日，我的业务已经过了15个工作日都没办好。而且我前前后后跑了三趟，每次窗口工作人员告诉我要补的材料都不一样，第一次说要户口本原件，第二次说还要结婚证，第三次又说要无房证明。让我白白请了三天假来回折腾。我要求给个明确的处理时间和结果！",
+    "expected_agent": "complaint_agent",
+    "expected_tools": ["create_complaint", "get_complaint_categories", "submit_suggestion"],
+    "keywords": ["光谷", "不动产登记", "超期", "材料不一致", "投诉"],
+    "difficulty": "hard",
+    "is_multi_turn": false,
+    "category": "投诉建议"
+  },
+  {
+    "id": 35,
+    "question": "我上次提了一个投诉，帮我查一下处理到哪一步了。",
+    "expected_agent": "record_agent",
+    "expected_tools": ["query_user_records"],
+    "keywords": ["投诉", "查询", "进度"],
+    "difficulty": "easy",
+    "is_multi_turn": true,
+    "category": "多轮对话"
+  },
+  {
+    "id": 36,
+    "question": "我上周三预约了社保业务，按时到了大厅结果窗口说系统里查不到我的预约信息，害我白跑一趟。帮我先查查那天到底有没有我的预约记录？要是系统的问题我要投诉你们。",
+    "expected_agent": "record_agent",
+    "expected_tools": ["search_appointments", "get_record_detail"],
+    "keywords": ["预约", "社保", "查不到", "投诉"],
+    "difficulty": "medium",
+    "is_multi_turn": true,
+    "category": "多轮对话"
+  },
+  {
+    "id": 37,
+    "question": "我三个月前通过你们平台提交了一个关于我们小区楼顶违建的投诉，到现在没有任何人联系我也没有任何处理结果。先帮我查查这个投诉记录还在不在？如果在的话为什么三个月没人处理？我要重新投诉并且要求升级到上级部门处理。",
+    "expected_agent": "record_agent",
+    "expected_tools": ["query_user_records", "get_record_detail"],
+    "keywords": ["违建", "三个月", "投诉", "升级"],
+    "difficulty": "hard",
+    "is_multi_turn": true,
+    "category": "多轮对话"
+  },
+  {
+    "id": 38,
+    "question": "帮我查查我最近提交的办件，有一个拖了好久没办完的我想投诉。",
+    "expected_agent": "record_agent",
+    "expected_tools": ["query_user_records"],
+    "keywords": ["办件", "查询", "投诉"],
+    "difficulty": "easy",
+    "is_multi_turn": true,
+    "category": "多轮对话"
+  },
+  {
+    "id": 39,
+    "question": "我上个月预约了工商变更登记业务，按照你们官网公示的材料清单准备的资料，结果到了窗口说材料不齐还要求额外提供租赁合同原件和房东身份证复印件。这些根本没在清单上写啊！帮我查一下我当时的预约详情和当时的材料清单公示记录，如果确实是你们公示信息有误，我要正式投诉。",
+    "expected_agent": "record_agent",
+    "expected_tools": ["search_appointments", "query_user_records", "get_record_detail"],
+    "keywords": ["工商变更", "材料清单", "公示", "投诉"],
+    "difficulty": "medium",
+    "is_multi_turn": true,
+    "category": "多轮对话"
+  },
+  {
+    "id": 40,
+    "question": "我是从外地来苏州光谷创业的，上个月注册了一家科技公司，同时办了几个业务。我想先查一下我名下目前所有正在办理的业务有哪些，看看有没有超期的。如果有超过承诺时限的我要投诉。另外顺便帮我查一下大学生创业补贴政策我能不能申请。",
+    "expected_agent": "record_agent",
+    "expected_tools": ["query_user_records", "get_record_detail"],
+    "keywords": ["创业", "科技公司", "超期", "投诉", "补贴"],
+    "difficulty": "hard",
+    "is_multi_turn": true,
+    "category": "多轮对话"
+  }
+]
