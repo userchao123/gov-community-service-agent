@@ -1,10 +1,18 @@
-# 苏州某社区政务服务多智能体咨询系统
+<img width="1910" height="915" alt="44bdfe77cfdc63e53a7a21f301055bd1" src="https://github.com/user-attachments/assets/486e854b-2bb0-4ada-9e4d-47e1745b2fc3" /><img width="1910" height="915" alt="30728f4f8ee2e1178ebe90f30bf2832c" src="https://github.com/user-attachments/assets/805d70af-5f4d-4d0e-9950-6a067da211bc" /># 苏州某社区政务服务多智能体咨询系统
 
-> **预研项目** | 基于 LangGraph + MCP + 双层记忆 + 三层知识库的智能政务客服系统
+>  | 基于 LangGraph + MCP + 双层记忆 + 三层知识库的智能政务客服系统
 
 ## 一、项目简介
 
 本项目是一个面向苏州某政务服务场景的智能客服预研系统，采用**多智能体协作架构**，包含 3 个专业 Agent，为群众提供政策咨询、办件查询、预约服务、办事指引、投诉受理等全方位政务服务。
+##  项目截图
+<img width="1910" height="915" alt="a3571cb7d4873d728d9cb2caf33b7903" src="https://github.com/user-attachments/assets/bf6eb6ea-25ba-4e8f-8c7b-438cc3a9c30a" />
+<img width="1910" height="915" alt="30728f4f8ee2e1178ebe90f30bf2832c" src="https://github.com/user-attachments/assets/56639aca-ee3f-4bba-95f8-c60c9bcd4aaf" />
+<img width="1910" height="915" alt="2972e66d3abe75dde4ebe8a1bbd71cc7" src="https://github.com/user-attachments/assets/feaf0842-ae9b-4a44-b1f3-09af4e2115b9" />
+<img width="1910" height="915" alt="2719521d7d745fdb52e0ffa79c512367" src="https://github.com/user-attachments/assets/96228eb5-44a0-4062-bd68-c9cf9ec21cde" />
+<img width="1910" height="915" alt="44bdfe77cfdc63e53a7a21f301055bd1" src="https://github.com/user-attachments/assets/028d9150-3ed6-4629-b26a-1742b4674ae7" />
+
+
 
 ### 核心特性
 
