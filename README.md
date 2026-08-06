@@ -1,4 +1,4 @@
-<img width="1910" height="915" alt="44bdfe77cfdc63e53a7a21f301055bd1" src="https://github.com/user-attachments/assets/486e854b-2bb0-4ada-9e4d-47e1745b2fc3" /><img width="1910" height="915" alt="30728f4f8ee2e1178ebe90f30bf2832c" src="https://github.com/user-attachments/assets/805d70af-5f4d-4d0e-9950-6a067da211bc" /># 苏州某社区政务服务多智能体咨询系统
+# 苏州某社区政务服务多智能体咨询系统
 
 >  | 基于 LangGraph + MCP + 双层记忆 + 三层知识库的智能政务客服系统
 
